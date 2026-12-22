@@ -112,10 +112,10 @@ LOGIN = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#101826"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BAO Bot">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Alpaca Bot">
 <title>Sign in</title><style>{{ css|safe }}</style></head><body>
 <div class="login"><form method="post">
-<h1><span>三只松鼠</span> BAO Bot</h1>
+<h1><span>三只松鼠</span> Alpaca Bot</h1>
 <p>Sign in to see your trades.</p>
 {% if msg %}<div class="dn">{{ msg }}</div>{% endif %}
 <input name="username" placeholder="Username" autocomplete="username" required autofocus>
@@ -127,7 +127,7 @@ DASH = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#101826"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BAO Bot">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Alpaca Bot">
 <script>
 window.__open=0;
 setInterval(function(){ if(!window.__open && !document.hidden){ location.reload(); } },30000);
@@ -144,10 +144,10 @@ function toggleChart(id,btn){
   }
 }
 </script>
-<title>BAO Bot</title><style>{{ css|safe }}</style></head><body>
+<title>Alpaca Bot</title><style>{{ css|safe }}</style></head><body>
 <div class="wrap">
 <header>
-  <h1><span>三只松鼠</span> BAO Bot</h1>
+  <h1><span>三只松鼠</span> Alpaca Bot</h1>
   <div class="row">
     <span class="status {{ 'on' if enabled else 'off' }}">{{ 'Trading on' if enabled else 'Trading paused' }}</span>
     <form method="post" action="/toggle"><button>{{ 'Pause trading' if enabled else 'Resume trading' }}</button></form>
@@ -226,7 +226,7 @@ SETTINGS = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#101826"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BAO Bot">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Alpaca Bot">
 <title>Settings</title><style>{{ css|safe }}</style></head><body>
 {% macro stats(rows, label) %}
 <div class="scroll"><table>
